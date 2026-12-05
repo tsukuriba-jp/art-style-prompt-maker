@@ -66,6 +66,18 @@
 
       main { max-width: 880px; margin: 0 auto; padding: 0 1.1rem 3rem; }
 
+      /* ---------- Quick steps ---------- */
+      .quick { display: grid; gap: 0; border: 2px solid var(--line); margin-top: 1.4rem; }
+      @media (min-width: 640px) { .quick { grid-template-columns: repeat(3, 1fr); } }
+      .quick .q { padding: .85rem .95rem; border-bottom: 1.5px solid var(--hair); }
+      .quick .q:last-child { border-bottom: 0; }
+      @media (min-width: 640px) {
+        .quick .q { border-bottom: 0; border-right: 1.5px solid var(--hair); }
+        .quick .q:last-child { border-right: 0; }
+      }
+      .quick .qn { font-family: "Archivo", sans-serif; font-weight: 900; font-size: 1.5rem; line-height: 1; display: block; margin-bottom: .35rem; }
+      .quick .qt { font-weight: 700; font-size: .92rem; line-height: 1.55; }
+
       /* ---------- Sections ---------- */
       section { padding-top: 1.9rem; }
       .sec-head { display: flex; align-items: baseline; gap: .7rem; border-bottom: 2px solid var(--line); padding-bottom: .45rem; margin-bottom: 1rem; }
@@ -154,6 +166,13 @@
     </header>
 
     <main>
+      <!-- QUICK STEPS -->
+      <div class="quick" aria-label="使い方（3ステップ）">
+        <div class="q"><span class="qn">1</span><span class="qt">変換したい写真を用意する</span></div>
+        <div class="q"><span class="qn">2</span><span class="qt">画風と画家を選んで、プロンプトをコピーする（「ChatGPTで開く」「Geminiで開く」ボタンでもOK）</span></div>
+        <div class="q"><span class="qn">3</span><span class="qt">ChatGPTやGeminiに写真を添付してプロンプトを貼ると、絵画風の画像ができます</span></div>
+      </div>
+
       <!-- 01 STYLE -->
       <section aria-labelledby="h-style">
         <div class="sec-head"><span class="num">01</span><h2 id="h-style">Style</h2><span class="jp">画風を選ぶ</span></div>
